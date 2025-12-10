@@ -1,0 +1,55 @@
+node_modules/
+dist/
+storybook-static/
+.turbo/
+.cache/
+.vite/
+public/tailwind.css
+coverage/
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tgz
+/.pnp.*
+/.pnp
+/.history/
+/.sass-cache/
+thumbs.db
+
+# Optional lockfiles (keep if you want deterministic installs)
+# package-lock.json
+# pnpm-lock.yaml
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*storybook.log
+storybook-static
